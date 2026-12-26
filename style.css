@@ -286,35 +286,39 @@ hr {
   margin-top: 3px;
 }
 
-.preview-toggle {
+.preview-link {
+  position: relative;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.72rem;
+  font-weight: normal;
   color: var(--muted);
-  background: var(--tag-bg);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 1px 8px;
   margin-left: 6px;
   vertical-align: middle;
-  cursor: pointer;
 }
 
-.preview-toggle:hover {
-  color: var(--link-hover);
+.preview-link img {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 10px);
+  width: 360px;
+  max-width: min(360px, 80vw);
+  background: var(--heading);
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-3px);
+  transition: opacity 0.1s ease, transform 0.1s ease;
+  z-index: 20;
+  pointer-events: none;
 }
 
-.preview-img {
-  display: block;
-  width: 200px;
-  height: 200px;
-  object-fit: cover;
-  object-position: 20% center;
-  margin-top: 12px;
-  border: 1px solid var(--border);
-}
-
-.preview-img[hidden] {
-  display: none;
+.preview-link:hover img,
+.preview-link:focus img {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
 }
 
 /* ── Resume ── */
