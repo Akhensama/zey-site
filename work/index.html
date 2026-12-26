@@ -22,9 +22,12 @@
 
   <h2>Studio</h2>
   <div class="work-item">
-    <h3>Fastness Entertainment</h3>
+    <h3>Fastness Entertainment <button class="preview-toggle" aria-expanded="false" aria-controls="fastness-preview" onclick="var img = document.getElementById('fastness-preview'); img.hidden = !img.hidden; this.setAttribute('aria-expanded', !img.hidden);">view</button></h3>
     <div class="role">Co-founder · Games for human flourishing · Since September 2026</div>
-    <img src="/work/images/fastness.jpg" alt="Fastness Entertainment homepage: Games for staying human." style="display: block; width: 100%; margin-top: 12px; border: 1px solid var(--border);">
+    <img id="fastness-preview" class="preview-img" src="/work/images/fastness.jpg" alt="Fastness Entertainment homepage: Games for staying human." hidden>
+    <p style="margin-top: 8px; font-size: 0.95rem;">
+      Fastness is a game studio focused on making games that deal with human flourishing, with the aim of preserving human agency and keeping friction alive in games.
+    </p>
   </div>
 
   <h2>Research</h2>
